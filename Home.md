@@ -4,6 +4,8 @@ Kuulutus on HyRin junioriotteluiden kuulutusapuri. Sovellus hakee ottelun tiedot
 
 **Osoite:** https://kuulutus.konderi.fi. Salasanan saat joukkueenjohdolta.
 
+Tämä ohje on luettavissa myös [GitHubin Wikissä](https://github.com/Konderi/Kuulutus/wiki).
+
 ## Sisällys
 
 | Sivu | Mitä löytyy |
@@ -12,9 +14,9 @@ Kuulutus on HyRin junioriotteluiden kuulutusapuri. Sovellus hakee ottelun tiedot
 | [Ottelun valinta](Ottelun-valinta) | Ottelun haku ja käsin luotu ottelu |
 | [Kokoonpanot](Kokoonpanot) | Pelaajien tarkistus, kentät, kapteenit, ääntämys |
 | [Kokoonpanokuulutus](Kokoonpanokuulutus) | Tervetulotoivotus, joukkueet ja tuomarit ennen ottelua |
-| [Pelitapahtumat](Pelitapahtumat) | Maalit, rangaistukset ja aikalisät ottelun aikana |
+| [Pelitapahtumat](Pelitapahtumat) | Ottelu-näkymä: seuranta, jono, voimasuhde |
 | [Rangaistukset ja voimasuhde](Rangaistukset-ja-voimasuhde) | ”Joukkueet täysilukuiset” ja Päättyi-painike |
-| [Käsikuulutukset](Käsikuulutukset) | Kaikki muut ohjeen kuulutukset painikkeista |
+| [Käsikuulutukset](Käsikuulutukset) | Kuulutukset-näkymä: kiinteät kuulutukset painikkeista |
 | [Äänet ja ääntämys](Äänet-ja-ääntämys) | Jarmo ja Kaisa, lukutyyli, englanti, nimien korjaus |
 | [Ongelmatilanteet](Ongelmatilanteet) | Usein kysytyt kysymykset ja vianetsintä |
 | [Ylläpito](Ylläpito) | Salasana, avaimet, julkaisu, kustannukset |
@@ -26,7 +28,7 @@ Sovelluksessa on neljä välilehteä. Puhelimella ne ovat alareunassa ja tableti
 1. **Ottelu**: valitse päivän ottelu.
 2. **Kokoonpanot**: tarkista joukkueet.
 3. **Kuulutus**: kokoonpanokuulutus ennen ottelua.
-4. **Tapahtumat**: pelikuulutukset ottelun aikana. Punainen numero kertoo kuuluttamattomat tapahtumat.
+4. **Tapahtumat**: kuulutukset ottelun aikana, jaettuna kahteen näkymään. *Ottelu*-näkymässä ovat tilanne, jono ja voimasuhde, ja *Kuulutukset*-näkymässä kiinteät kuulutukset. Punainen numero kertoo kuuluttamattomat tapahtumat.
 
 Yläpalkissa näkyvät valittu ottelu, tulostilanne ja *LIVE*-merkki, kun ottelu on käynnissä. Kun ääni soi, alareunassa näkyy toistopalkki, jonka **■ Pysäytä**-painike keskeyttää kuulutuksen heti.
 
