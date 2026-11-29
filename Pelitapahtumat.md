@@ -28,9 +28,9 @@ Kytkimen alla näkyy myös, pysyykö näyttö päällä:
 
 - ☀ **Näyttö pysyy päällä seurannan ajan**: kaikki kunnossa.
 - **Näyttö voi sammua – napauta sivua**: osa selaimista sallii näytön pitämisen päällä vasta napautuksen jälkeen. Napauta mitä tahansa kohtaa sivulla.
-- **Selain ei osaa pitää näyttöä päällä**: pidennä näytön lukitusaikaa laitteen asetuksista ottelun ajaksi.
+- Jos oranssi ilmoitus ei poistu napauttamalla, pidennä näytön lukitusaikaa laitteen asetuksista ottelun ajaksi.
 
-Näytön voi pitää päällä Androidin Chromessa, Edgessä, Samsung Internetissä ja Firefoxissa sekä iPhonen Safarissa (iOS 16.4 tai uudempi; kotivalikkoon lisättynä sovelluksena iOS 18.4 tai uudempi).
+Näytön voi pitää päällä Androidin Chromessa, Edgessä, Samsung Internetissä ja Firefoxissa sekä iPhonen kaikissa selaimissa (Safari, Chrome, Firefox, Edge). iPhonessa sovellus käyttää varmistuksena pientä näkymätöntä ja äänetöntä videota, joka estää näytön lukittumisen.
 
 > **Miksi tapahtuma näkyy viiveellä?** TiTu julkaisee tiedot noin 30 sekunnin välein kaikille otteluille kerralla. Tapahtuma näkyy täällä siksi yleensä 5–40 sekuntia kirjauksen jälkeen, ja lisäksi tulee kirjurin laitteen oma viive. Viive johtuu TiTusta, eikä sovellus voi nopeuttaa sitä. Jos tiedät tapahtuman jo kirjurilta, voit kuuluttaa sen heti, kun se ilmestyy jonoon.
 
