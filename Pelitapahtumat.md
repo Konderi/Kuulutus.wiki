@@ -22,7 +22,9 @@ Asetukset tehdään kerran ennen ottelua, eikä niitä tarvitse ottelun aikana.
 
 ### Tilanne ja seuranta
 
-Ylimmässä kortissa näkyvät tulos, peliaika ja erä. Laita **Seuraa ottelua** päälle ottelun alussa. Sovellus hakee silloin TiTusta tiedot 5 sekunnin välein, ja kytkimen alla näkyy viimeisin päivitysaika.
+Ylimmässä kortissa näkyvät tulos, peliaika ja erä. Laita **Seuraa ottelua** päälle ottelun alussa. Sovellus hakee silloin TiTusta tiedot 3 sekunnin välein ja pitää näytön päällä. Kytkimen alla näkyy, milloin tiedot haettiin ja milloin TiTu viimeksi päivittyi.
+
+> **Miksi tapahtuma näkyy viiveellä?** TiTu julkaisee tiedot noin 30 sekunnin välein kaikille otteluille kerralla. Tapahtuma näkyy täällä siksi yleensä 5–40 sekuntia kirjauksen jälkeen, ja lisäksi tulee kirjurin laitteen oma viive. Viive johtuu TiTusta, eikä sovellus voi nopeuttaa sitä. Jos tiedät tapahtuman jo kirjurilta, voit kuuluttaa sen heti, kun se ilmestyy jonoon.
 
 ### Kuulutettavat
 

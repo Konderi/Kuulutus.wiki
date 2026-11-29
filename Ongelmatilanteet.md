@@ -9,7 +9,10 @@ Toimitsijat eivät ole vielä syöttäneet kokoonpanoa TiTuun. Paina hetken pä�
 **Pelipaikat näyttävät väärältä.**
 Junioreilla TiTussa ei ole kenttäjakoa, ja pelipaikka on joskus vain ”kenttäpelaaja”. Kuulutus luetaan silloin numerojärjestyksessä, mikä on ohjeen mukaista. Korjaa paikka tarvittaessa pelaajalistassa.
 
-**Tapahtuma ei tule jonoon.**
+**Tapahtuma tulee jonoon vasta 30–60 sekunnin päästä.**
+TiTu julkaisee tiedot noin 30 sekunnin välein, ja kirjurin laite lähettää kirjaukset omalla viiveellään. Sovellus ei voi nopeuttaa tätä. Pidä sovellus auki ja näyttö päällä: jos puhelin lukittuu tai vaihdat toiseen sovellukseen, selain hidastaa hakuja, mikä lisää viivettä.
+
+**Tapahtuma ei tule jonoon ollenkaan.**
 - Onko **Seuraa ottelua** päällä?
 - Onko tapahtumatyyppi valittu asetuksissa (*Muuta → Tulospalvelusta jonoon*)?
 - Onko toimitsija jo kirjannut tapahtuman? Tarkista tilanne tulospalvelu.leijonat.fi:stä.
